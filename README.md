@@ -1,13 +1,13 @@
 # Shared Infrastructure: Data Generation & Ingestion
 
-**[Live Interactive Dashboard](https://nicholasjh-work.github.io/feature-adoption-retention/)**
+**[Live Interactive Dashboard](https://nicholashidalgo.github.io/feature-adoption-retention/)**
 
 Foundational data layer for a wearable health analytics platform. Generates 12 months of synthetic member data, loads it into PostgreSQL (local demo) or Snowflake (production), and provides the raw tables consumed by downstream dbt projects.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/nicholasjh-work/Infra-data-pipelines.git
+git clone https://github.com/nicholashidalgo/Infra-data-pipelines.git
 cd Infra-data-pipelines
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -71,8 +71,8 @@ python snowflake/loader.py --data-dir data/
 
 ## Related Repos
 
-- [feature-adoption-retention](https://github.com/nicholasjh-work/feature-adoption-retention) - dbt models for weekly adoption metrics and cohort retention curves
-- [experimentation-segmentation](https://github.com/nicholasjh-work/Experimentation-segmentation) - A/B test analysis and K-means user segmentation
+- [feature-adoption-retention](https://github.com/nicholashidalgo/feature-adoption-retention) - dbt models for weekly adoption metrics and cohort retention curves
+- [experimentation-segmentation](https://github.com/nicholashidalgo/Experimentation-segmentation) - A/B test analysis and K-means user segmentation
 
 ## Tech Stack
 
